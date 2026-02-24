@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VEXA | Future Tech Systems</title>
+    <style>
+        :root {
+            --bg: #050505;
+            --card: #0f0f0f;
+            --accent: #8b5cf6; /* بنفسجي فيكسا المميز */
+            --text: #e0e0e0;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+        body { background-color: var(--bg); color: var(--text); line-height: 1.6; overflow-x: hidden; }
+
+        /* Navigation */
+        nav { padding: 20px 10% ; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1a1a1a; sticky; top: 0; background: rgba(5,5,5,0.8); backdrop-filter: blur(10px); z-index: 1000; }
+        .logo-container { display: flex; align-items: center; gap: 10px; }
+        .nav-links { display: flex; gap: 25px; list-style: none; }
+        .nav-links a { color: var(--text); text-decoration: none; font-size: 14px; transition: 0.3s; }
+        .nav-links a:hover { color: var(--accent); }
+
+        /* Hero Section */
+        header { padding: 100px 10% 60px; text-align: center; }
+        header h1 { font-size: 3.5rem; letter-spacing: -1px; margin-bottom: 20px; }
+        header span { color: var(--accent); }
+        header p { max-width: 700px; margin: 0 auto; color: #888; font-size: 1.1rem; }
+
+        /* Description Section */
+        .about-section { padding: 60px 10%; background: #080808; border-top: 1px solid #111; }
+        .about-content { max-width: 900px; margin: 0 auto; text-align: justify; color: #aaa; }
+        .about-content h2 { color: #fff; margin-bottom: 20px; text-align: center; }
+
+        /* Products Grid */
+        .products { padding: 80px 10%; }
+        .section-title { text-align: center; margin-bottom: 50px; font-size: 2rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .product-card { background: var(--card); padding: 30px; border-radius: 15px; border: 1px solid #1a1a1a; transition: 0.4s; position: relative; overflow: hidden; }
+        .product-card:hover { border-color: var(--accent); transform: translateY(-10px); box-shadow: 0 10px 30px rgba(139, 92, 246, 0.1); }
+        .product-card h3 { margin-bottom: 15px; color: #fff; }
+        .product-card p { font-size: 14px; color: #777; margin-bottom: 20px; }
+        .btn-link { color: var(--accent); text-decoration: none; font-weight: bold; font-size: 13px; display: flex; align-items: center; gap: 5px; }
+
+        /* Contact Section */
+        .contact { padding: 80px 10%; text-align: center; background: #080808; }
+        .contact-box { max-width: 500px; margin: 0 auto; background: var(--card); padding: 40px; border-radius: 20px; border: 1px solid var(--accent); }
+        input, textarea { width: 100%; padding: 12px; margin-bottom: 15px; background: #1a1a1a; border: 1px solid #333; border-radius: 8px; color: #fff; outline: none; }
+        .btn-submit { background: var(--accent); color: #fff; border: none; padding: 12px 30px; border-radius: 8px; cursor: pointer; font-weight: bold; width: 100%; }
+
+        footer { padding: 40px; text-align: center; border-top: 1px solid #111; font-size: 12px; color: #555; }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5rem; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo-container">
+        <svg width="40" height="40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="100" height="100" rx="20" fill="#8B5CF6"/>
+            <path d="M30 35L50 65L70 35" stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M35 65L65 35" stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+        </svg>
+        <h2 style="letter-spacing: 2px;">VEXA</h2>
+    </div>
+    <ul class="nav-links">
+        <li><a href="#about">من نحن</a></li>
+        <li><a href="#products">منتجاتنا</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+    </ul>
+</nav>
+
+<header>
+    <h1>نحن نصنع <span>المستقبل</span> الرقمي</h1>
+    <p>شركة VEXA هي رائدة الحلول البرمجية الذكية، ندمج بين الإبداع التقني والبساطة لتقديم تجارب مستخدم لا تُنسى.</p>
+</header>
+
+<section id="about" class="about-section">
+    <div class="about-content">
+        <h2>عن VEXA</h2>
+        <p>
+            تأسست VEXA لتكون المظلة التقنية لمجموعة من الحلول البرمجية المبتكرة. نحن نؤمن بأن التكنولوجيا يجب أن تكون في متناول الجميع، سواء كانوا مبرمجين محترفين أو مستخدمين عاديين يبحثون عن حلول لمشاكلهم اليومية.
+            <br><br>
+            تتخصص شركتنا في تطوير الأدوات الإنتاجية، الأنظمة المالية، والمنصات التعليمية المتطورة. نحن لا نبني مجرد مواقع، بل نبني بيئات عمل متكاملة تساعد الأفراد على النمو والنجاح في العصر الرقمي. مع VEXA، الجودة هي المحرك الأساسي لكل سطر برمج نكتبه.
+        </p>
+    </div>
+</section>
+
+<section id="products" class="products">
+    <h2 class="section-title">مشاريع VEXA</h2>
+    <div class="grid">
+        <div class="product-card">
+            <h3>calzy os</h3>
+            <p>أدواتك الذكية لحساب السعرات، نسبة الدهون، وكتلة الجسم بدقة علمية. نساعدك في تخطيط التنشيف أو التضخيم وتتبع عاداتك الصحية في مكان واحد، بكل فخر من شركة Vexa."
+</p>
+            <a href="https://ahmedgall.github.io/Calorie-counting-/" class="btn-link">فتح الأداة ←</a>
+        </div>
+
+
+
+
+        <div class="product-card">
+            <h3>VEXA English</h3>
+            <p>منصة تعليمية ذكية تعتمد على التفاعل الصوتي لتعليم اللغة الإنجليزية من الصفر حتى الاحتراف لعامة الناس.</p>
+            <a href="#" class="btn-link">قريباً.. استعد ←</a>
+        </div>
+
+     
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <div class="contact-box">
+        <h2 style="margin-bottom: 20px;">تواصل مع VEXA</h2>
+        <input type="text" id="userName" placeholder="الاسم الكامل">
+        <input type="email" id="userEmail" placeholder="البريد الإلكتروني">
+        <textarea id="userMessage" rows="4" placeholder="كيف يمكننا مساعدتك؟"></textarea>
+        <button class="btn-submit" onclick="sendEmail()">إرسال عبر البريد الإلكتروني</button>
+        
+        <p style="margin: 15px 0; color: #555;">أو</p>
+        
+        <a href="https://wa.me/201207982437" target="_blank" style="text-decoration: none;">
+            <button class="btn-submit" style="background: #25D366;">تواصل سريع عبر واتساب</button>
+        </a>
+    </div>
+</section>
+
+<a href="https://wa.me/201207982437" class="whatsapp-float" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" width="35">
+</a>
+
+<style>
+    /* تنسيق زر الواتساب العائم */
+    .whatsapp-float {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background-color: #25d366;
+        color: #FFF;
+        border-radius: 50px;
+        text-align: center;
+        padding: 12px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        z-index: 1000;
+        transition: 0.3s;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .whatsapp-float:hover {
+        transform: scale(1.1);
+        background-color: #128C7E;
+    }
+</style>
+
+<script>
+function sendEmail() {
+    const name = document.getElementById('userName').value;
+    const email = document.getElementById('userEmail').value;
+    const message = document.getElementById('userMessage').value;
+    
+    // ضع إيميلك هنا
+    const myEmail = "vexa.Arabs@gmail.com"; 
+    
+    const subject = encodeURIComponent("طلب تواصل من موقع VEXA - " + name);
+    const body = encodeURIComponent("الاسم: " + name + "\nالبريد: " + email + "\n\nالرسالة:\n" + message);
+    
+    // فتح الجيميل أو تطبيق الميل الافتراضي
+    window.location.href = `mailto:${myEmail}?subject=${subject}&body=${body}`;
+}
+</script>
+
+<footer>
+    <p>&copy; 2026 VEXA Systems. All rights reserved. Designed with passion for the future.</p>
+</footer>
+
+</body>
+</html>
